@@ -16,3 +16,4 @@
 * It isn't possible to downgrade to a previous version of Google Chrome unfortunately (unless you have a licensed edition of chocolatey), due to google only providing a general url to the latest version of the program. Not even after disabling the Auto-update functionality. Chromium does not have this problem. 
 * MS Edge cannot be updated because it is always fixed to a version of Windows 10 so if you have newer Windows then you have newer Edge. There is some unknown error with running the Edge browser. The browser opens but nothing happens. MicrosoftWebDriver is for Edge - the EdgeHTML version needs to be the newest. IEDriverServer is for IE11. 
 * Older versions of IE cannot be installed on Windows 10. Windows 10 supports only IE11.
+* https://github.com/bonigarcia/webdrivermanager/blob/master/src/main/resources/versions.properties driver manager
