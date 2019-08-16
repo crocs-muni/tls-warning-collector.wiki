@@ -8,3 +8,13 @@
 
 ## Chromium
 1. Chromium versions older than 34 are open on small window and it cannot be opened full screen.
+
+## Chrome
+1. It isn't possible to downgrade to a previous version of Google Chrome unfortunately (unless you have a licensed edition of chocolatey), due to google only providing a general url to the latest version of the program. Not even after disabling the Auto-update functionality. 
+
+## Internet Explorer
+1. Older versions of IE cannot be installed on Windows 10. Windows 10 supports only IE11.
+
+## Microsoft Edge
+1. MS Edge cannot be updated because it is always fixed to a version of Windows 10 so if you have newer Windows then you have newer Edge. 
+2. There is some unknown error with running the Edge browser. The browser opens but nothing happens. 
