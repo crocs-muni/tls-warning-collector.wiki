@@ -12,5 +12,7 @@
 * Drivers do not need to be in the PATH individually. Only the folder with all driver folders need to be in PATH. 
 
 ## Repositories
-* https://github.com/operasoftware/operachromiumdriver/releases - repository for Opera drivers
+* https://github.com/mozilla/geckodriver/releases - repository for Firefox geckodrivers
+* https://github.com/operasoftware/operachromiumdriver/releases - repository for Opera operadrivers
+* https://chromedriver.storage.googleapis.com/index.html - repository for Chromium/Chrome chromedrivers
 * https://github.com/bonigarcia/webdrivermanager/blob/master/src/main/resources/versions.properties driver manager
