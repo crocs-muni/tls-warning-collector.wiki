@@ -33,6 +33,23 @@
 ## Opera
 * Opera 62 - 61 -> Operadriver 75
 * Opera 60 - 59 -> Operadriver 2.45
-* Opera 60 - 59 -> Operadriver 2.45
-* Opera 60 - 59 -> Operadriver 2.45
-* Opera 60 - 59 -> Operadriver 2.45
+* Opera 58 -> Operadriver 2.42
+* Opera 57 -> Operadriver 2.41
+* Opera 56 -> Operadriver 2.40
+* Opera 55 -> Operadriver 2.38
+* Opera 54 -> Operadriver 2.37
+* Opera 53 -> Operadriver 2.36
+* Opera 52 - 51 -> Operadriver 2.35
+* Opera 50 -> Operadriver 2.33
+* Opera 49 -> Operadriver 2.32
+* Opera 48 -> Operadriver 2.30
+* Opera 47 -> Operadriver 2.30
+* Opera 46 - 43 -> Operadriver 2.29
+* Opera 42 - 41 -> Operadriver 2.27
+* Opera 40 and less -> Operadriver 0.2.2
+
+## Internet Explorer
+* Internet Explorer 11 -> IEDriverServer
+
+## Microsoft Edge
+Edge -> MicrosoftWebDriver
