@@ -52,4 +52,4 @@
 * Internet Explorer 11 -> IEDriverServer
 
 ## Microsoft Edge
-* Edge -> MicrosoftWebDriver
+* Edge -> MicrosoftWebDriver (EdgeHTML version needs to be the newest)
