@@ -1,3 +1,5 @@
+This page is a collection of browser versions and their driver versions.
+
 ## Firefox
 * Firefox 62      -> Geckodriver 24
 * Firefox 61 - 52 -> Geckodriver 17
