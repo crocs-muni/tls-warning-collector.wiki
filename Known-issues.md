@@ -1,3 +1,5 @@
+Here are known issues we are currently facing with each browser.
+
 ## Firefox
 1. Firefox version 51 - 47 has ssl certificate error thrown by selenium which is fixed in Firefox version 52.
 
