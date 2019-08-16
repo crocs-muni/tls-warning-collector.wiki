@@ -49,7 +49,7 @@
 * Opera 40 and less -> Operadriver 0.2.2
 
 ## Internet Explorer
-* Internet Explorer 11 -> IEDriverServer
+* Internet Explorer 11 -> IEDriverServer
 
 ## Microsoft Edge
-Edge -> MicrosoftWebDriver
+* Edge -> MicrosoftWebDriver
