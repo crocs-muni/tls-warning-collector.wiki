@@ -1,4 +1,4 @@
-# Welcome to the tls-warning-collector wiki!
+## General notes
 
 * We are using Chocolatey as a package installer for Windows.
 * Right now we are using only Windows 10.
