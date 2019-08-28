@@ -1,10 +1,12 @@
+## Supported browser versions
 These are versions which are currently (not yet sure if all of them) supported in config.yaml
 ### Firefox:
-`versions:
+<pre>
+versions: 
       - 64.0 
       - 63.0 
       - 62.0 
-      - 61.0 
+      - 61.0
       - 60.0 
       - 59.0 
       - 58.0 
@@ -48,10 +50,11 @@ These are versions which are currently (not yet sure if all of them) supported i
       - 19.0 
       - 18.0 
       - 15.0
-`
+</pre>
 
 ### Chromium:
-`versions:
+<pre>
+versions:
       - 75.0.3770.142 
       - 73.0.3683.75 
       - 72.0.3626.121 
@@ -93,10 +96,12 @@ These are versions which are currently (not yet sure if all of them) supported i
       - 33.0.1732.0 
       - 32.0.1701.0 
       - 31.0.1650.4 
-      - 30.0.1599.14`
+      - 30.0.1599.14
+</pre>
 
 ### Opera:
-`versions:
+<pre>
+versions:
       - 58.0.3135.118 
       - 57.0.3098.116 
       - 56.0.3051.116 
@@ -141,4 +146,5 @@ These are versions which are currently (not yet sure if all of them) supported i
       - 17.0.1241.53 
       - 16.0.1196.80 
       - 15.0.1147.141 
-      - 12.15`
+      - 12.15
+</pre>
