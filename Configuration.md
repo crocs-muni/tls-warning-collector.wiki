@@ -1,4 +1,3 @@
-# Configuration structure
 In the config.yaml you can see different options. Here is the description for each option.
 ## cases
 Here you can choose what kind of certificates you want to take screenshots of. (eg. Expired, Revoked, Wrong Host, .. etc.) Those you don't want to run, you simply comment out.
