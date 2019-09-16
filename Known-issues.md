@@ -3,6 +3,7 @@ Here are known issues we are currently facing with each browser.
 ## Firefox
 1. Firefox version 51 - 47 has ssl certificate error thrown by selenium which is fixed in Firefox version 52.
  * Therefore it's not possible to take screenshots for: expired, wrong-host, self-signed, untrusted-root and revoked certificates.
+3. Firefox 47 is throwing error: [WinError 6] the Handle is invalid. 
 2. Firefox 44 and 15 did not get uninstalled.
 
 ## Opera
