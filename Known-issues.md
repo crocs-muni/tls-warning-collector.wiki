@@ -2,6 +2,7 @@ Here are known issues we are currently facing with each browser.
 
 ## Firefox
 1. Firefox 44 and 15 did not get uninstalled.
+2. Firefox version 51 - 47 has ssl certificate error thrown by selenium which is fixed in Firefox version 52.
 
 ## Opera
 1. Opera does not accept send_keys() from Selenium. So far it accepts Keys.TAB but does not accept ALT, F4, Space and more.
