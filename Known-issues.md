@@ -6,6 +6,7 @@ Here are known issues we are currently facing with each browser.
 ## Opera
 1. Opera does not accept send_keys() from Selenium. So far it accepts Keys.TAB but does not accept ALT, F4, Space and more.
 2. Opera is not closing the browser - don't know why yet. Works on old versions but new still does not quit. However, closing windows works.
+3. Versions 21 and lower are not supported by selenium driver. There is only driver version ‘0.1.0’ but it wants even some earlier beta for that which is not accessible anymore.
 
 ## Chromium
 1. Chromium versions older than 34 are open on small window and it cannot be opened full screen.
