@@ -1,7 +1,7 @@
 This page is a collection of browser versions and their driver versions.
 
 ## Firefox
-* Firefox 62      -> Geckodriver 24
+* Firefox 62 and greater     -> Geckodriver 24
 * Firefox 61 - 52 -> Geckodriver 17
 * Firefox 51 - 47 -> Geckodriver 14
 * Firefox 46 and less    -> Geckodriver 10
@@ -33,9 +33,9 @@ This page is a collection of browser versions and their driver versions.
 * Chromium 29 and less -> Chromedriver 2.6
 
 ## Opera
-* Opera 62 - 61 -> Operadriver 75
-* Opera 60 - 59 -> Operadriver 2.45
-* Opera 58 -> Operadriver 2.42
+* Opera 36 and greater -> Operadriver 76
+* Opera 62 -> Operadriver 2.41
+* Opera 62 - 58 -> Operadriver 2.45
 * Opera 57 -> Operadriver 2.41
 * Opera 56 -> Operadriver 2.40
 * Opera 55 -> Operadriver 2.38
