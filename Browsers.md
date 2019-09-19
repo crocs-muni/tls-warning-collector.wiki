@@ -48,7 +48,9 @@ This page is a collection of browser versions and their driver versions.
 * Opera 47 -> Operadriver 2.30
 * Opera 46 - 43 -> Operadriver 2.29
 * Opera 42 - 41 -> Operadriver 2.27
-* Opera 40 and less -> Operadriver 0.2.2
+* Opera 40 and 27 -> Operadriver 0.2.2
+* Opera 26 -> Operadriver 0.2.0
+* Opera 25 and lower -> Operadriver 0.1.0
 
 ## Internet Explorer
 * Internet Explorer 11 -> IEDriverServer
