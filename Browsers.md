@@ -33,7 +33,7 @@ This page is a collection of browser versions and their driver versions.
 * Chromium 29 and less -> Chromedriver 2.6
 
 ## Opera
-* Opera 36 and greater -> Operadriver 76
+* Opera 63 and greater -> Operadriver 76
 * Opera 62 -> Operadriver 2.41
 * Opera 62 - 58 -> Operadriver 2.45
 * Opera 57 -> Operadriver 2.41
