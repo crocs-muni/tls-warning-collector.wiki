@@ -10,7 +10,7 @@ Here are known issues we are currently facing with each browser.
 3. Versions 21 and lower are not supported by selenium driver. There is only driver version ‘0.1.0’ but it wants even some earlier beta for that which is not accessible anymore.
 
 ## Chromium
-1. Chromium versions older than 34 are open on small window and it cannot be opened full screen.
+1. Chromium versions older than 34 are open on small window and it cannot be opened full screen by default. We had to do a workaround which works.
 
 ## Chrome
 1. It isn't possible to downgrade to a previous version of Google Chrome unfortunately (unless you have a licensed edition of chocolatey), due to google only providing a general url to the latest version of the program. Not even after disabling the Auto-update functionality. 
