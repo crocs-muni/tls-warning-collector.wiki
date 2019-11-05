@@ -1,7 +1,7 @@
 ## General notes
 
 * We are using Chocolatey as a package installer for Windows.
-* Right now we are using only Windows 10.
+* Right now we are using only Windows 10 and Windows 7.
 
 ## Browsers
 
