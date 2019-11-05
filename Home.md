@@ -9,7 +9,7 @@
 * Safari only has one version supported by Windows on Chocolatey, therefore it is not interesting for us now.
 * We go for the first version of each major release because developer practices say that minor versions are security patches and major versions can bring a change of UI.
 * Each older version is not supported by newer version of chromedriver (Chromium), geckodriver (Firefox) and operadriver (Opera) as well.
-* Drivers do not need to be in the PATH individually. Only the folder with all driver folders need to be in PATH. 
+* Drivers do not need to be in the PATH individually since their exact location is used in code. 
 
 ## Repositories
 * https://github.com/mozilla/geckodriver/releases - repository for Firefox geckodrivers
