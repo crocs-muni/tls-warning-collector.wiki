@@ -4,7 +4,7 @@ This page is a collection of browser versions and their driver versions.
 * Firefox 62 and greater     -> Geckodriver 24
 * Firefox 61 - 52 -> Geckodriver 17
 * Firefox 51 - 47 -> Geckodriver 14
-* Firefox 46 and less    -> Geckodriver 10
+* Firefox 46 and less    -> Geckodriver 10/11
 
 ## Chromium/Chrome
 * Chromium 76 -> Chromedriver 76
