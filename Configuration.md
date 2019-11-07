@@ -8,4 +8,4 @@ Again, those you don't want to run, you simply comment out.
 
 ## browsers
 For each browser there is browser name, package, binary and versions. The "test-versions" won't be there in the final version. They are there only for testing purposes. If you don't want to run all of the versions then you can use "test-versions" or "one-version", but you have to change the `if statement` in the `main.py` file (`for version in cfg['browsers'][browserID]['versions']` --> `for version in cfg['browsers'][browserID]['test-versions'] or .....['one-version']`).
-* For Chromium running on x86 OS you have to change the file location of the `Application` from `...\Program Files (x86)\` to `...\Program Files\` only (function - `set_chromium_capabilities`). 
+* For Chromium running on x86 OS you have to change the file location of the `Application` from `...\Program Files (x86)\` to `...\Program Files\` only (function - `set_chromium_capabilities` in `browsers.py`). 
