@@ -1,5 +1,7 @@
 Here are known issues we are currently facing with each browser.
 
+Some of the browsers are not uninstalled because they don't have an option for silent uninstall. Chocolatey should have the issue fixed in their paid version.
+
 ## Firefox
 1. Firefox 44 and 15 did not get uninstalled.
 2. Firefox version 51 - 47 has ssl certificate error thrown by selenium which is fixed in Firefox version 52.
