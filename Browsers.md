@@ -53,7 +53,7 @@ This page is a collection of browser versions and their driver versions.
 * Opera 25 and lower -> Operadriver 0.1.0
 
 ## Internet Explorer
-* Internet Explorer 11 -> IEDriverServer
+* Internet Explorer 11 -> IEDriverServer 3.141.0 (same as Selenium version)
 
 ## Microsoft Edge
 * Edge -> MicrosoftWebDriver (EdgeHTML version needs to be the newest)
