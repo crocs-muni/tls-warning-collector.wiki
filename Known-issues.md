@@ -13,9 +13,13 @@ Some of the browsers are not uninstalled because they don't have an option for s
 
 ## Chromium
 1. Chromium versions older than 34 are open on small window and it cannot be opened full screen by default. We had to do a workaround which works.
+### Chromium local installation
+`Start-Process -Wait -FilePath "path-to-chromium" -ArgumentList "/S --do-not-launch-chrome" -PassThru` -
+This code works for installation of chromium from exe.
 
 ## Chrome
 1. It isn't possible to downgrade to a previous version of Google Chrome unfortunately (unless you have a licensed edition of chocolatey), due to google only providing a general url to the latest version of the program. Not even after disabling the Auto-update functionality. 
+
 
 ## Internet Explorer
 1. Older versions of IE cannot be installed on Windows 10. Windows 10 supports only IE11.
